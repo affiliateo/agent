@@ -52,6 +52,24 @@ key, add the server yourself instead (see "Just the skill" below).
 Open **Settings**, **Connectors**, **Add custom connector**, and enter `https://affiliateo.com/api/mcp`.
 Click **Connect** and authorize on the Affiliateo page.
 
+### Cursor and Grok Build
+
+The plugin connects by signing in with Affiliateo, with no key to copy: the first time the agent uses it,
+your browser opens the Affiliateo Authorize page. The plugin file is `.cursor-plugin/plugin.json`.
+
+To connect the server by hand instead, add it to your `mcp.json` (`~/.cursor/mcp.json`, or `.cursor/mcp.json`
+in a project):
+
+```json
+{
+  "mcpServers": {
+    "affiliateo": {
+      "url": "https://affiliateo.com/api/mcp"
+    }
+  }
+}
+```
+
 ### Hermes Agent
 
 ```

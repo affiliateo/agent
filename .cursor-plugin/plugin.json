@@ -1,0 +1,33 @@
+{
+  "name": "affiliateo",
+  "displayName": "Affiliateo",
+  "version": "1.2.0",
+  "description": "Run your Affiliateo business from your AI agent: affiliate programs and payouts, products, revenue and customers, invoices, leads and bookings, paid ads on six networks, funnels, courses, community, support and Live Chat.",
+  "author": {
+    "name": "Affiliateo"
+  },
+  "homepage": "https://affiliateo.com/docs/api",
+  "repository": "https://github.com/affiliateo/agent",
+  "license": "MIT",
+  "logo": "assets/icon.svg",
+  "keywords": [
+    "affiliateo",
+    "affiliate",
+    "affiliate marketing",
+    "payouts",
+    "revenue",
+    "subscriptions",
+    "ads",
+    "leads",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "affiliate",
+    "revenue",
+    "ads",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
