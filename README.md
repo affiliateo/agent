@@ -103,6 +103,26 @@ To sign in instead of using a key, add the server yourself rather than installin
 hermes mcp add affiliateo --url https://affiliateo.com/api/mcp --auth oauth
 ```
 
+### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=affiliateo&config=%7B%22url%22%3A%22https%3A%2F%2Faffiliateo.com%2Fapi%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+Click **Add to Kiro**, or add the server to `.kiro/settings/mcp.json` in your project (or
+`~/.kiro/settings/mcp.json` for every project):
+
+```json
+{
+  "mcpServers": {
+    "affiliateo": {
+      "url": "https://affiliateo.com/api/mcp"
+    }
+  }
+}
+```
+
+In the Kiro IDE and Kiro CLI it connects by signing in with Affiliateo, with no key to copy: the first time
+Kiro connects, your browser opens the Affiliateo Authorize page.
+
 ### Just the skill (any agent)
 
 ```
@@ -150,7 +170,8 @@ claude mcp add --transport http affiliateo https://affiliateo.com/api/mcp --head
 
 - API reference: https://affiliateo.com/docs/api
 - Everything in one file for agents: https://affiliateo.com/llms-full.txt
-- Support: https://affiliateo.com
+- Privacy policy: https://affiliateo.com/privacy
+- Support: support@affiliateo.com or https://affiliateo.com
 
 ## License
 
