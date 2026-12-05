@@ -70,6 +70,16 @@ in a project):
 }
 ```
 
+### Gemini CLI
+
+```
+gemini extensions install https://github.com/affiliateo/agent
+```
+
+The extension adds the Affiliateo MCP server and the Affiliateo skill. It connects by signing in with Affiliateo, with no
+key to copy: the first time the agent uses it, your browser opens the Affiliateo Authorize page. If it does not open by
+itself, run `/mcp auth affiliateo`. The extension file is `gemini-extension.json`.
+
 ### Hermes Agent
 
 ```

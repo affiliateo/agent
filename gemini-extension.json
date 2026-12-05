@@ -1,0 +1,10 @@
+{
+  "name": "affiliateo",
+  "version": "1.2.0",
+  "description": "Run your Affiliateo business from your AI agent: affiliate programs and payouts, products, revenue and customers, invoices, leads and bookings, paid ads on six networks, funnels, courses, community, support and Live Chat.",
+  "mcpServers": {
+    "affiliateo": {
+      "httpUrl": "https://affiliateo.com/api/mcp"
+    }
+  }
+}
